@@ -4,7 +4,7 @@
 
 <br/>
 
-<img src="assets/profile.png" width="170" alt="Muhammad Afzal Soomro" style="border-radius:50%;border:4px solid #00c6ff;"/>
+<img src="profile.png" width="170" alt="Muhammad Afzal Soomro" style="border-radius:50%;border:4px solid #00c6ff;"/>
 
 <br/><br/>
 
