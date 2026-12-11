@@ -1,36 +1,49 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:2c5364,100:00c6ff&height=220&section=header&text=Muhammad%20Afzal%20Soomro&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Engineer%20%C2%B7%20Backend%20Developer%20%C2%B7%20Cloud-Native%20Systems&descAlignY=58&descAlign=50" width="100%"/>
-
-<br/>
-
-<img src="profile.png" width="170" alt="Muhammad Afzal Soomro" style="border-radius:50%;border:4px solid #00c6ff;"/>
-
-<br/><br/>
-
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=26&duration=2800&pause=900&color=00E0FF&center=true&vCenter=true&width=700&lines=AI+Engineer+%7C+Backend+Developer;Cloud-Native+Systems+Builder;I+Reason+Carefully.+Build+Deliberately.;Problem+%E2%86%92+Design+%E2%86%92+Ship+%E2%86%92+Verify" alt="Typing SVG" />
-</a>
-
-<br/>
-
-[![Profile views](https://komarev.com/ghpvc/?username=yasir-soomro&style=for-the-badge&color=00c6ff&label=PROFILE+VIEWS)](https://github.com/yasir-soomro)
-[![Followers](https://img.shields.io/github/followers/yasir-soomro?style=for-the-badge&color=0f2027&labelColor=00c6ff&label=FOLLOWERS)](https://github.com/yasir-soomro?tab=followers)
-[![Stars](https://img.shields.io/github/stars/yasir-soomro?style=for-the-badge&color=0f2027&labelColor=00c6ff&label=STARS)](https://github.com/yasir-soomro)
-
-<p>
-  <a href="https://github.com/yasir-soomro"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-  <a href="https://www.linkedin.com/in/muhammad-afzal-soomro/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="https://www.youtube.com/@yasirafzal-soomro"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white"/></a>
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=230&section=header&text=Muhammad%20Afzal%20Soomro&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=AI%20Engineer%20%C2%B7%20Backend%20Developer%20%C2%B7%20Cloud-Native%20Systems&descAlignY=58&descAlign=50&descSize=18" width="100%"/>
 
 </div>
 
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr>
+<td width="220" align="center" valign="top">
+
+<img src="profile.png" width="190" alt="Muhammad Afzal Soomro"/>
+
+<br/>
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yasir-soomro)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammad-afzal-soomro/)
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@yasirafzal-soomro)
+
+</td>
+<td valign="middle">
+
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=24&duration=2800&pause=900&color=00E0FF&center=false&vCenter=true&width=600&height=90&lines=AI+Engineer+%7C+Backend+Developer;Cloud-Native+Systems+Builder;I+Reason+Carefully.+Build+Deliberately.;Problem+%E2%86%92+Design+%E2%86%92+Ship+%E2%86%92+Verify" alt="Typing SVG" />
+</a>
+
+*I work from the problem backwards: understand constraints, test assumptions, compare trade-offs, and verify the result.*
+
+<p>
+<img src="https://komarev.com/ghpvc/?username=yasir-soomro&style=flat-square&color=00c6ff&label=PROFILE+VIEWS"/>
+<img src="https://img.shields.io/github/followers/yasir-soomro?style=flat-square&color=00c6ff&label=FOLLOWERS"/>
+<img src="https://img.shields.io/github/stars/yasir-soomro?style=flat-square&color=00c6ff&label=STARS"/>
+</p>
+
+</td>
+</tr>
+</table>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12&height=4&width=100%" width="100%"/>
+
+<div align="center">
 <img src="https://raw.githubusercontent.com/platane/platane/output/github-contribution-grid-snake.svg" width="100%"/>
+</div>
 
----
+<br/>
 
-### 🧠 Engineering focus
+## 🧠 Engineering focus
 
 I build software around practical problems, with attention to how a system behaves beyond the happy path.
 
@@ -40,9 +53,9 @@ I build software around practical problems, with attention to how a system behav
 - 🤖 **Applied AI** — explore agent workflows, retrieval-augmented generation (RAG), and the Model Context Protocol (MCP).
 - 📦 **Software delivery** — use Docker for repeatable environments and GitHub Actions to automate checks and delivery workflows.
 
-<br/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12&height=2&width=100%" width="100%"/>
 
-### 🛠️ Current toolkit
+## 🛠️ Current toolkit
 
 <div align="center">
 <img src="https://skillicons.dev/icons?i=ts,py,fastapi,nextjs,postgres,supabase,docker,githubactions,cloudflare,git&theme=dark&perline=10" />
@@ -64,9 +77,9 @@ I build software around practical problems, with attention to how a system behav
 
 > *This list reflects tools I work with or am actively exploring — it does not imply equal depth across every tool.*
 
-<br/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12&height=2&width=100%" width="100%"/>
 
-### 🚀 Selected work
+## 🚀 Selected work
 
 <table>
 <tr>
@@ -111,9 +124,9 @@ A place to practise data structures, algorithms, and structured problem solving 
 </tr>
 </table>
 
-<br/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12&height=2&width=100%" width="100%"/>
 
-### 🔄 From problem to deployment
+## 🔄 From problem to deployment
 
 A feature isn't finished when it works once — I care how it's tested, packaged, configured, and shipped.
 
@@ -141,9 +154,9 @@ flowchart LR
 
 > I'm developing these practices project by project. I only add deployment badges or provider claims when a project has a real, working deployment.
 
-<br/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12&height=2&width=100%" width="100%"/>
 
-### 🔭 What I am exploring
+## 🔭 What I am exploring
 
 <div align="center">
 
@@ -156,24 +169,24 @@ flowchart LR
 
 </div>
 
-<br/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12&height=2&width=100%" width="100%"/>
 
-### 📊 GitHub activity
+## 📊 GitHub activity
 
 <div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=yasir-soomro&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight&bg_color=0,0f2027,2c5364&title_color=00c6ff&icon_color=00c6ff&text_color=ffffff" width="48%"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yasir-soomro&layout=compact&hide_border=true&theme=tokyonight&bg_color=0,0f2027,2c5364&title_color=00c6ff&text_color=ffffff" width="40%"/>
+
+<img src="https://github-readme-stats.vercel.app/api?username=yasir-soomro&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight&bg_color=0,0f2027,2c5364&title_color=00c6ff&icon_color=00c6ff&text_color=ffffff&cache_seconds=1800" height="165"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=yasir-soomro&hide_border=true&theme=tokyonight&background=0F2027&ring=00C6FF&fire=00C6FF&currStreakLabel=00C6FF" height="165"/>
 
 <br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=yasir-soomro&hide_border=true&theme=tokyonight&background=0F2027&ring=00C6FF&fire=00C6FF&currStreakLabel=00C6FF" width="60%"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yasir-soomro&layout=compact&hide_border=true&theme=tokyonight&bg_color=0,0f2027,2c5364&title_color=00c6ff&text_color=ffffff&cache_seconds=1800" width="48%"/>
 
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=yasir-soomro&theme=tokyo-night&hide_border=true&bg_color=0f2027&color=00c6ff&line=00c6ff&point=ffffff" width="100%"/>
 </div>
 
----
+> *If a card above shows a broken image icon, it's just the free stats service being briefly rate-limited — refresh the page after a minute and it loads normally.*
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12&height=4&width=100%" width="100%"/>
 
 <div align="center">
 
@@ -181,6 +194,6 @@ flowchart LR
 
 *Open to thoughtful collaboration, technical discussion, and useful feedback.*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c6ff,50:2c5364,100:0f2027&height=120&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=120&section=footer" width="100%"/>
 
 </div>
