@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0D1117&height=230&section=header&text=Muhammad%20Afzal%20Soomro&fontSize=44&fontColor=E3B341&animation=fadeIn&fontAlignY=35&desc=Forward-Deployed%20Engineer%20%C2%B7%20AI%20%26%20Edge%20Systems%20%C2%B7%20Backend%20Developer&descAlignY=58&descAlign=50&descSize=17" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=000000&height=230&section=header&text=Muhammad%20Afzal%20Soomro&fontSize=44&fontColor=E3B341&animation=fadeIn&fontAlignY=35&desc=Forward-Deployed%20Engineer%20%C2%B7%20AI%20%26%20Edge%20Systems%20%C2%B7%20Backend%20Developer&descAlignY=58&descAlign=50&descSize=17" width="100%"/>
 
 </div>
 
@@ -12,9 +12,9 @@
 
 <br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=E3B341)](https://github.com/yasir-soomro)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=E3B341)](https://www.linkedin.com/in/muhammad-afzal-soomro/)
-[![YouTube](https://img.shields.io/badge/YouTube-0D1117?style=for-the-badge&logo=youtube&logoColor=E3B341)](https://www.youtube.com/@yasirafzal-soomro)
+[![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=E3B341)](https://github.com/yasir-soomro)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=E3B341)](https://www.linkedin.com/in/muhammad-afzal-soomro/)
+[![YouTube](https://img.shields.io/badge/YouTube-000000?style=for-the-badge&logo=youtube&logoColor=E3B341)](https://www.youtube.com/@yasirafzal-soomro)
 
 </td>
 <td valign="middle">
@@ -26,9 +26,9 @@
 *I embed with the problem first — then design, build, and deploy the system that actually fits it.*
 
 <p>
-<img src="https://komarev.com/ghpvc/?username=yasir-soomro&style=flat-square&color=0D1117&label=PROFILE+VIEWS&labelColor=E3B341"/>
-<img src="https://img.shields.io/github/followers/yasir-soomro?style=flat-square&color=0D1117&label=FOLLOWERS&labelColor=E3B341"/>
-<img src="https://img.shields.io/github/stars/yasir-soomro?style=flat-square&color=0D1117&label=STARS&labelColor=E3B341"/>
+<img src="https://komarev.com/ghpvc/?username=yasir-soomro&style=flat-square&color=000000&label=PROFILE+VIEWS&labelColor=E3B341"/>
+<img src="https://img.shields.io/github/followers/yasir-soomro?style=flat-square&color=000000&label=FOLLOWERS&labelColor=E3B341"/>
+<img src="https://img.shields.io/github/stars/yasir-soomro?style=flat-square&color=000000&label=STARS&labelColor=E3B341"/>
 </p>
 
 </td>
@@ -38,7 +38,11 @@
 <img src="https://capsule-render.vercel.app/api?type=rect&color=E3B341&height=3" width="100%"/>
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/yasir-soomro/yasir-soomro/output/github-contribution-grid-snake.svg" width="100%"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yasir-soomro/yasir-soomro/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/yasir-soomro/yasir-soomro/output/github-contribution-grid-snake.svg" />
+  <img alt="contribution snake" src="https://raw.githubusercontent.com/yasir-soomro/yasir-soomro/output/github-contribution-grid-snake.svg" width="100%"/>
+</picture>
 </div>
 
 <br/>
@@ -153,9 +157,9 @@ flowchart LR
     F -- Yes --> H[🌐 Deploy to Cloudflare Workers]
     H --> I[✅ Verify in production]
 
-    style A fill:#0D1117,stroke:#E3B341,color:#fff
-    style H fill:#0D1117,stroke:#E3B341,color:#fff
-    style I fill:#E3B341,stroke:#0D1117,color:#000
+    style A fill:#000000,stroke:#E3B341,color:#fff
+    style H fill:#000000,stroke:#E3B341,color:#fff
+    style I fill:#E3B341,stroke:#000000,color:#000
 ```
 
 - 🐳 **Docker** — package an application and its runtime dependencies into a repeatable container image.
@@ -171,12 +175,12 @@ flowchart LR
 
 <div align="center">
 
-![Agentic](https://img.shields.io/badge/Agentic_Patterns-0D1117?style=for-the-badge&logoColor=E3B341)
-![MCP](https://img.shields.io/badge/MCP-0D1117?style=for-the-badge&logoColor=E3B341)
-![RAG](https://img.shields.io/badge/RAG-0D1117?style=for-the-badge&logoColor=E3B341)
-![Workers AI](https://img.shields.io/badge/Cloudflare_Workers_AI-0D1117?style=for-the-badge&logo=cloudflare&logoColor=E3B341)
-![CI/CD](https://img.shields.io/badge/CI/CD-0D1117?style=for-the-badge&logo=githubactions&logoColor=E3B341)
-![FDE](https://img.shields.io/badge/Forward_Deployed_Engineering-0D1117?style=for-the-badge&logoColor=E3B341)
+![Agentic](https://img.shields.io/badge/Agentic_Patterns-000000?style=for-the-badge&logoColor=E3B341)
+![MCP](https://img.shields.io/badge/MCP-000000?style=for-the-badge&logoColor=E3B341)
+![RAG](https://img.shields.io/badge/RAG-000000?style=for-the-badge&logoColor=E3B341)
+![Workers AI](https://img.shields.io/badge/Cloudflare_Workers_AI-000000?style=for-the-badge&logo=cloudflare&logoColor=E3B341)
+![CI/CD](https://img.shields.io/badge/CI/CD-000000?style=for-the-badge&logo=githubactions&logoColor=E3B341)
+![FDE](https://img.shields.io/badge/Forward_Deployed_Engineering-000000?style=for-the-badge&logoColor=E3B341)
 
 </div>
 
@@ -186,12 +190,12 @@ flowchart LR
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=yasir-soomro&show_icons=true&hide_border=true&rank_icon=github&theme=dark&bg_color=0D1117&title_color=E3B341&icon_color=E3B341&text_color=C9D1D9" height="165"/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=yasir-soomro&hide_border=true&background=0D1117&ring=E3B341&fire=E3B341&currStreakLabel=E3B341&sideLabels=C9D1D9&dates=8B949E" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api?username=yasir-soomro&show_icons=true&hide_border=true&rank_icon=github&theme=dark&bg_color=000000&title_color=E3B341&icon_color=E3B341&text_color=C9D1D9" height="165"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=yasir-soomro&hide_border=true&background=000000&ring=E3B341&fire=E3B341&currStreakLabel=E3B341&sideLabels=C9D1D9&dates=8B949E" height="165"/>
 
 <br/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yasir-soomro&layout=compact&hide_border=true&theme=dark&bg_color=0D1117&title_color=E3B341&text_color=C9D1D9" width="48%"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yasir-soomro&layout=compact&hide_border=true&theme=dark&bg_color=000000&title_color=E3B341&text_color=C9D1D9" width="48%"/>
 
 </div>
 
@@ -205,6 +209,6 @@ flowchart LR
 
 *Open to forward-deployed, high-ownership work — and to thoughtful technical collaboration.*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0D1117&height=120&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=000000&height=120&section=footer" width="100%"/>
 
 </div>
