@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=000000&height=230&section=header&text=Muhammad%20Afzal%20Soomro&fontSize=44&fontColor=E3B341&animation=fadeIn&fontAlignY=35&desc=Forward-Deployed%20Engineer%20%C2%B7%20AI%20%26%20Edge%20Systems%20%C2%B7%20Backend%20Developer&descAlignY=58&descAlign=50&descSize=17" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=000000&height=230&section=header&text=Muhammad%20Afzal%20Soomro&fontSize=44&fontColor=E3B341&animation=fadeIn&fontAlignY=35&desc=Forward-Deployed%20Engineer%20%C2%B7%20AI%20and%20Edge%20Systems%20%C2%B7%20Backend%20Developer&descAlignY=58&descAlign=50&descSize=17" width="100%"/>
 
 </div>
 
@@ -20,7 +20,7 @@
 <td valign="middle">
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=23&duration=2800&pause=900&color=E3B341&center=false&vCenter=true&width=620&height=100&lines=Forward-Deployed+Engineer+%7C+AI+Systems;Cloudflare+Workers+%26+Workers+AI;Problem-First.+Evidence-Driven.+Shipped.;Problem+%E2%86%92+Design+%E2%86%92+Deploy+%E2%86%92+Verify" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=23&duration=2800&pause=900&color=E3B341&center=false&vCenter=true&width=620&height=100&lines=Forward-Deployed+Engineer+%7C+AI+Systems;Cloudflare+Workers+and+Workers+AI;Problem-First.+Evidence-Driven.+Shipped.;Problem+%E2%86%92+Design+%E2%86%92+Deploy+%E2%86%92+Verify" alt="Typing SVG" />
 </a>
 
 *I embed with the problem first — then design, build, and deploy the system that actually fits it.*
